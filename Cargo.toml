@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/fuji-engine", "crates/fuji-game"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+fuji-engine = { path = "crates/fuji-engine" }
+glam = "0.29"
+pollster = "0.4"
+wgpu = "27"
+winit = "0.30"
+bytemuck = { version = "1.21", features = ["derive"] }

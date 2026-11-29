@@ -1,0 +1,12 @@
+[package]
+name = "fuji-game"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "fuji"
+path = "src/main.rs"
+
+[dependencies]
+fuji-engine.workspace = true
+glam.workspace = true
